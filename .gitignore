@@ -1,0 +1,12 @@
+# OS / editor junk
+Thumbs.db
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Secrets (절대 업로드 금지 / 禁止上传)
+.env
+*.key
+*.pem
+config.local.js

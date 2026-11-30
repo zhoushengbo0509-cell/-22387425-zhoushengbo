@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="site.title">포트폴리오 · 作品集</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ====== Header / 헤더 ====== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo" data-i18n="site.logo">안녕하세요! 👋</h1>
+      <nav class="nav">
+        <a href="#about" data-i18n="nav.about">자기소개 · 自我介绍</a>
+        <a href="#works" data-i18n="nav.works">포트폴리오 · 作品集</a>
+        <a href="#travel" data-i18n="nav.travel">여행 가이드 · 旅行指南</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="언어 전환 / 切换语言">
+          🇰🇷 KOR ⇄ 🇨🇳 CHN
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== Hero ====== -->
+    <section class="hero">
+      <div class="container">
+        <h2 data-i18n="hero.title">안녕하세요, 저는 주성보입니다! 👋<br/>你好，我是朱成普！</h2>
+        <p class="hero-sub" data-i18n="hero.sub">대구대학교 AI컴퓨터공학과 재학생 · 大邱大学 AI 计算机专业在读</p>
+        <p class="hero-tip" data-i18n="hero.tip">우측 상단 버튼으로 언어를 전환할 수 있어요 · 点击右上角按钮可切换语言</p>
+      </div>
+    </section>
+
+    <!-- ====== About / 자기소개 ====== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h3 class="section-title" data-i18n="about.title">01. 자기소개 · 自我介绍</h3>
+        <div class="card-grid two">
+          <div class="card">
+            <h4 data-i18n="about.info">기본 정보 · 基本信息</h4>
+            <ul class="info-list">
+              <li><span data-i18n="about.name">이름 · 姓名</span><strong>주성보 / 朱成普</strong></li>
+              <li><span data-i18n="about.major">전공 · 专业</span><strong data-i18n="about.majorVal">AI컴퓨터공학 · AI 计算机</strong></li>
+              <li><span data-i18n="about.city">거주 · 城市</span><strong>대구 · 大邱</strong></li>
+              <li><span data-i18n="about.hobby">취미 · 爱好</span><strong data-i18n="about.hobbyVal">게임 · 여행 · 编程 · 游戏 · 旅行 · 写代码</strong></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4 data-i18n="about.intro">소개 글 · 个人介绍</h4>
+            <p data-i18n="about.introText">
+              안녕하세요! 한국에서 AI컴퓨터공학을 공부하고 있습니다.
+              웹 개발과 프로그래밍을 배우며 작은 프로젝트를 직접 만들어 보는 것을 좋아해요.
+              你好！我在韩国学习 AI 计算机专业，喜欢做网页开发和编程，乐于动手完成一个个小项目。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Works / 포트폴리오 ====== -->
+    <section id="works" class="section alt">
+      <div class="container">
+        <h3 class="section-title" data-i18n="works.title">02. 포트폴리오 · 作品集</h3>
+        <div class="card-grid three">
+          <article class="card work-card">
+            <div class="work-emoji">🌐</div>
+            <h4 data-i18n="works.w1.title">개인 홈페이지 · 个人主页</h4>
+            <p data-i18n="works.w1.desc">HTML/CSS/JS로 만든 반응형 개인 소개 웹사이트입니다. · 用 HTML/CSS/JS 制作的响应式个人介绍网站。</p>
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </article>
+          <article class="card work-card">
+            <div class="work-emoji">✅</div>
+            <h4 data-i18n="works.w2.title">할 일 관리 앱 · 待办清单应用</h4>
+            <p data-i18n="works.w2.desc">할 일을 추가·완료·삭제할 수 있는 간단한 웹 앱입니다. · 可添加、完成、删除待办事项的简单网页应用。</p>
+            <span class="tag">JS</span><span class="tag">LocalStorage</span>
+          </article>
+          <article class="card work-card">
+            <div class="work-emoji">🎮</div>
+            <h4 data-i18n="works.w3.title">미니 게임 · 小游戏</h4>
+            <p data-i18n="works.w3.desc">브라우저에서 바로 플레이할 수 있는 간단한 미니 게임을 기획 중입니다. · 正在策划可在浏览器直接游玩的简单小游戏。</p>
+            <span class="tag">기획 중 · 规划中</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Travel / 여행 가이드 ====== -->
+    <section id="travel" class="section">
+      <div class="container">
+        <h3 class="section-title" data-i18n="travel.title">03. 여행 가이드 · 旅行指南</h3>
+        <p class="section-sub" data-i18n="travel.sub">대구·경상도 지역 추천 여행지 · 大邱及庆尚道推荐景点</p>
+        <div class="card-grid three">
+          <article class="card place-card">
+            <div class="place-emoji">🏞️</div>
+            <h4 data-i18n="travel.p1.name">알프스 공원 · 阿尔卑斯公园</h4>
+            <p data-i18n="travel.p1.desc">넓은 잔디밭과 계절 꽃을 볼 수 있는 대구 대표 공원이에요. · 大邱代表性公园，有宽阔草坪和四季花卉。</p>
+          </article>
+          <article class="card place-card">
+            <div class="place-emoji">🏮</div>
+            <h4 data-i18n="travel.p2.name">김광석 길 · 金光石路</h4>
+            <p data-i18n="travel.p2.desc">벽화와 노래비가 있는 추억의 거리, 사진 찍기 좋아요. · 有壁画和歌手纪念碑的怀旧街道，很适合拍照。</p>
+          </article>
+          <article class="card place-card">
+            <div class="place-emoji">🌊</div>
+            <h4 data-i18n="travel.p3.name">부산 해운대 · 釜山海云台</h4>
+            <p data-i18n="travel.p3.desc">바다를 보며 휴식하기 좋은 동해안 대표 해변입니다. · 适合看海放松的东海代表性海滩。</p>
+          </article>
+        </div>
+
+        <!-- 간단한 방문자 메모 기능 / 简易留言功能 -->
+        <div class="card memo-box">
+          <h4 data-i18n="travel.memo.title">방명록 메모 · 留言板</h4>
+          <p class="section-sub" data-i18n="travel.memo.sub">방문한 곳과 느낌을 간단히 적어 보세요. · 简单记录你去过的地方和感受。</p>
+          <div class="memo-form">
+            <input type="text" id="memoInput" data-placeholder="travel.memo.placeholder"
+                   placeholder="예: 부산 바다가 정말 좋았어요! / 例：釜山的海真的很棒！" />
+            <button id="memoAdd" type="button" data-i18n="travel.memo.add">등록 · 提交</button>
+          </div>
+          <ul id="memoList" class="memo-list"></ul>
+          <p id="memoEmpty" class="empty-hint" data-i18n="travel.memo.empty">아직 메모가 없어요. 첫 메모를 남겨보세요! · 还没有留言，来留第一条吧！</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.text">© 2026 주성보 · 오픈소스 SW 과제 · © 2026 朱成普 · 开源软件作业</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
